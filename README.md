@@ -6,7 +6,7 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=800&color=7AA2F7&center=true&vCenter=true&width=560&lines=D%C3%A9veloppeur+ind%C3%A9pendant;React+%C2%B7+Node.js+%C2%B7+Discord.js+%C2%B7+C%23+%2F+.NET;Je+construis%2C+je+teste%2C+je+livre." alt="Développeur indépendant · React, Node.js, Discord.js, C# / .NET · Je construis, je teste, je livre." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=800&color=7AA2F7&center=true&vCenter=true&width=560&lines=D%C3%A9veloppeur+ind%C3%A9pendant;En+apprentissage+continu;J'apprends+en+construisant." alt="Développeur indépendant · En apprentissage continu · J'apprends en construisant." />
 
 <br/>
 
@@ -14,7 +14,7 @@
 [![Stars](https://img.shields.io/github/stars/Hugo3400?style=flat-square&label=stars&labelColor=1a1b26&color=bb9af7)](https://github.com/Hugo3400?tab=repositories)
 ![France](https://img.shields.io/badge/bas%C3%A9_en-France-7dcfff?style=flat-square&labelColor=1a1b26)
 
-**[À propos](#-à-propos)** &nbsp;·&nbsp; **[Stack](#-stack)** &nbsp;·&nbsp; **[Projets](#-projets)** &nbsp;·&nbsp; **[En ce moment](#-en-ce-moment)** &nbsp;·&nbsp; **[Activité](#-activité)**
+**[À propos](#-à-propos)** &nbsp;·&nbsp; **[Ce que j'apprends](#-ce-que-japprends)** &nbsp;·&nbsp; **[Projets](#-projets)** &nbsp;·&nbsp; **[En ce moment](#-en-ce-moment)** &nbsp;·&nbsp; **[Activité](#-activité)**
 
 </div>
 
@@ -22,13 +22,15 @@
 
 ## 👋 À propos
 
-Je suis **Hugo**, développeur indépendant basé en France. Je conçois mes projets de A à Z : le code, l'hébergement sur mon propre serveur Linux et l'animation des communautés Discord qui vont avec.
+Je suis **Hugo**, développeur indépendant basé en France. Je mène mes projets de A à Z : le code, l'hébergement sur mon propre serveur Linux et l'animation des communautés Discord qui vont avec.
 
-Je développe des applications et des outils pour le web et pour Windows, ainsi que des bots Discord.
+Je ne suis expert d'aucun langage : **je suis en train de les apprendre**. Chaque projet me sert à découvrir quelque chose de nouveau, à faire des erreurs et à progresser.
 
-> J'apprends en construisant : chaque projet me sert à monter d'un cran.
+> J'apprends en construisant : chaque projet me fait monter d'un cran.
 
-## 🧰 Stack
+## 📚 Ce que j'apprends
+
+Les langages et outils que je pratique en ce moment, à travers mes projets. Je les apprends au fil de l'eau, je ne les maîtrise pas encore tous.
 
 | Domaine | Technologies |
 | :-- | :-- |
@@ -42,16 +44,15 @@ Je développe des applications et des outils pour le web et pour Windows, ainsi 
 |     | Projet | Description |
 | :-: | :-- | :-- |
 | 🎮 | [**Express Luncher**](https://github.com/Hugo3400/Express-Luncher) | Launcher Windows qui regroupe dans une seule bibliothèque les jeux installés depuis Steam, Epic Games, GOG, EA, Ubisoft et d'autres plateformes. *En développement.* |
-| 🗄️ | [**TabulaDB**](https://github.com/Hugo3400/TabulaDB-releases) | Client de bases de données pour Windows : MariaDB/MySQL, PostgreSQL et SQLite. |
 | ⚡ | **OptiWindows** | Outil d'optimisation Windows regroupant plus de 150 réglages pour les performances et la gestion du système. |
 
 Certains dépôts restent privés le temps de leur développement.
 
 ## 🔭 En ce moment
 
-- 🎮 Je construis **Express Luncher** en C# / .NET
-- 📘 Je consolide **TypeScript**
-- 🛠️ Je prépare de nouveaux outils
+- 🎮 J'apprends **C# / .NET** en construisant **Express Luncher**
+- 📘 J'apprends **TypeScript**
+- 🛠️ Je prépare de nouveaux outils pour continuer à progresser
 
 ## 📈 Activité
 
@@ -63,6 +64,6 @@ Certains dépôts restent privés le temps de leur développement.
 
 <br/><br/>
 
-<sub>« Je construis, je teste, je livre. »</sub>
+<sub>« J'apprends, je construis, je progresse. »</sub>
 
 </div>
